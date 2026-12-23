@@ -260,7 +260,7 @@ export const executiveBody2025: ExecutiveMember[] = [
     body: "ComSoc",
     name: "Labiba Tahia",
     email: "labiba.tahia@g.bracu.ac.bd",
-    imageUrl: "/assets/people/executive-body-2025/Labiba-Tahia.png",
+    imageUrl: "/assets/people/executive-body-2025/Labiba-Tahia.jpg",
     sortOrder: 26,
   },
   {
